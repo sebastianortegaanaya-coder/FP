@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Metros cubicos tanque de agua"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-11-19 01:48:27 a.&#160;m."/>
+        <attribute name="created" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0xOTswMTo0NjowNSBhLsKgbS47MjUyNQ=="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0xOTswMTo0ODoyNyBhLsKgbS47MTsyNjM5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Ancho, Largo, Alto, Precio, MetroC, Total" type="Integer" array="False" size=""/>
+            <input variable="Precio"/>
+            <input variable="Ancho"/>
+            <input variable="Largo"/>
+            <input variable="Alto"/>
+            <assign variable="MetroC" expression="Ancho*Largo*Alto"/>
+            <assign variable="Total" expression="Precio*MetroC"/>
+            <output expression="Total" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

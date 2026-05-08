@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Suma de 10 n&#250;meros"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-26 04:56:16 p.&#160;m."/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLVRIM0QySDc7MjAyNi0wNC0yNjswMzo0MDoyMSBwLsKgbS47MzA0Mg=="/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVRIM0QySDc7MjAyNi0wNC0yNjswNDo1NjoxNiBwLsKgbS47MTszMTYy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="I, Valor, Suma, Valor2" type="Integer" array="False" size=""/>
+            <assign variable="Suma" expression="0"/>
+            <for variable="I" start="1" end="10" direction="inc" step="1">
+                <input variable="Valor"/>
+                <assign variable="Suma" expression="Suma+Valor"/>
+                <output expression="Suma" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

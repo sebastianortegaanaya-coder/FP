@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Cuadernos"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-11-19 02:16:58 a.&#160;m."/>
+        <attribute name="created" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0xOTswMjowMDo1NyBhLsKgbS47MjUyMw=="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0xOTswMjoxNjo1OCBhLsKgbS47MTsyNjM5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Cuadernos, Total, PrecioCuader, Descuento" type="Integer" array="False" size=""/>
+            <assign variable="PrecioCuader" expression="2500"/>
+            <input variable="Cuadernos"/>
+            <if expression="Cuadernos&gt;=1000">
+                <then>
+                    <assign variable="Descuento" expression="Cuadernos*PrecioCuader"/>
+                    <assign variable="Total" expression="Descuento*0.2"/>
+                </then>
+                <else>
+                    <assign variable="Total" expression="Cuadernos*PrecioCuader"/>
+                </else>
+            </if>
+            <output expression="Total" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

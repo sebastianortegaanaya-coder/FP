@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Mayor de 2"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-11-19 01:45:38 a.&#160;m."/>
+        <attribute name="created" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0xOTswMTozNzo0NSBhLsKgbS47MjUyOQ=="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0xOTswMTo0NTozOCBhLsKgbS47MjsyNjM5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="NumeroA, NumeroB, NumeroC, Mayor" type="Integer" array="False" size=""/>
+            <input variable="NumeroA"/>
+            <input variable="NumeroB"/>
+            <input variable="NumeroC"/>
+            <if expression="NumeroA&gt;NumeroB">
+                <then>
+                    <if expression="NumeroA&gt;NumeroC">
+                        <then>
+                            <assign variable="Mayor" expression="NumeroA"/>
+                        </then>
+                        <else>
+                            <assign variable="Mayor" expression="NumeroC"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <if expression="NumeroB&gt;NumeroC">
+                        <then>
+                            <assign variable="Mayor" expression="NumeroB"/>
+                        </then>
+                        <else>
+                            <assign variable="Mayor" expression="NumeroC"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="Mayor" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

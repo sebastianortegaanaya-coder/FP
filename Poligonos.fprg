@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Poligonos"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-11-26 01:56:35 a.&#160;m."/>
+        <attribute name="created" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0yNjswMToxNjo1NyBhLsKgbS47MjUyNw=="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0yNjswMToyMDoyMyBhLsKgbS47MTtFU1RVRElBTlRFO1AzNjsyMDI1LTExLTI2OzEyOjQ0OjUwIGEuwqBtLjs1MjA1"/>
+        <attribute name="edited" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0yNjswMTo1NjozNSBhLsKgbS47MTsyNjM1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="I, Cantidad, J" type="Integer" array="False" size=""/>
+            <input variable="Cantidad"/>
+            <for variable="J" start="1" end="Cantidad" direction="inc" step="1">
+                <for variable="I" start="1" end="Cantidad" direction="inc" step="1">
+                    <forward expression="100" pen="down"/>
+                    <turn expression="360/Cantidad" rotate="right"/>
+                </for>
+                <turn expression="360/Cantidad" rotate="right"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

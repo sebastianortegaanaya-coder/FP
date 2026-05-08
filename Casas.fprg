@@ -1,0 +1,119 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Casas"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-12-03 01:27:33 am"/>
+        <attribute name="created" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0yNjswMTo1NDo0NSBhLsKgbS47MjUyNg=="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0yNjswMzowODoyMCBhLsKgbS47MTsyNjI4"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVRIM0QySDc7MjAyNi0wNS0wNzswNDoyMDowOCBwLsKgbS47MTszMTU0"/>
+        <attribute name="edited" value="RVNUVURJQU5URTtFUS0zNjsyMDI1LTEyLTAzOzAxOjI3OjMzIGFtOzI7MjQ5MQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Cantidad, I" type="Integer" array="False" size=""/>
+            <input variable="Cantidad"/>
+            <call expression="HacerCasa"/>
+            <for variable="I" start="1" end="Cantidad" direction="inc" step="1">
+                <call expression="HacerCasa"/>
+            </for>
+        </body>
+    </function>
+    <function name="HacerCasa" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Tama&#241;o, Alto, Ancho" type="Real" array="False" size=""/>
+            <declare name="I" type="Integer" array="False" size=""/>
+            <assign variable="Tama&#241;o" expression="random(100)"/>
+            <assign variable="Alto" expression="Tama&#241;o*10"/>
+            <assign variable="Ancho" expression="Tama&#241;o*10"/>
+            <call expression="HacerRectangulo(Alto,Ancho)"/>
+            <forward expression="Alto" pen="down"/>
+            <call expression="HacerTriangulo(Alto,Ancho)"/>
+            <turn expression="45" rotate="right"/>
+            <forward expression="Alto" pen="down"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="(Ancho/8)*5" pen="down"/>
+            <turn expression="90" rotate="right"/>
+            <call expression="HacerRectangulo(Ancho/3,Alto/4)"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="Ancho/8" pen="down"/>
+            <turn expression="90" rotate="left"/>
+            <forward expression="Alto/3" pen="down"/>
+            <turn expression="180" rotate="left"/>
+            <forward expression="Alto/3" pen="down"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="Ancho/8" pen="down"/>
+            <turn expression="180" rotate="right"/>
+            <forward expression="(Ancho/8)*5" pen="down"/>
+            <turn expression="90" rotate="left"/>
+            <forward expression="Alto/2" pen="down"/>
+            <turn expression="90" rotate="left"/>
+            <forward expression="Ancho/8" pen="up"/>
+            <call expression="HacerRectangulo(Ancho/5,Alto/5)"/>
+            <turn expression="180" rotate="right"/>
+            <forward expression="Ancho/8" pen="up"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="Alto/2" pen="down"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="Ancho" pen="down"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="Alto/2" pen="down"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="Ancho/8" pen="up"/>
+            <turn expression="90" rotate="left"/>
+            <call expression="HacerRectangulo(Ancho/5,Alto/5)"/>
+            <turn expression="90" rotate="left"/>
+            <forward expression="Ancho/8" pen="up"/>
+            <turn expression="90" rotate="left"/>
+            <forward expression="Alto/2" pen="down"/>
+            <turn expression="90" rotate="left"/>
+            <forward expression="Ancho" pen="down"/>
+            <turn expression="90" rotate="left"/>
+            <call expression="HacerRectangulo(Ancho,Alto)"/>
+            <forward expression="Alto" pen="down"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="Ancho" pen="down"/>
+            <turn expression="135" rotate="left"/>
+            <forward expression="sqrt(((Alto/2)*(Alto/2))+((Ancho/2)*(Ancho/2)))" pen="down"/>
+            <turn expression="45" rotate="left"/>
+            <forward expression="Ancho" pen="down"/>
+            <turn expression="180" rotate="right"/>
+            <forward expression="Ancho" pen="down"/>
+            <turn expression="45" rotate="right"/>
+            <forward expression="sqrt(((Alto/2)*(Alto/2))+((Ancho/2)*(Ancho/2)))" pen="down"/>
+            <turn expression="45" rotate="right"/>
+            <forward expression="Alto" pen="down"/>
+            <turn expression="180" rotate="right"/>
+        </body>
+    </function>
+    <function name="HacerRectangulo" type="None" variable="">
+        <parameters>
+            <parameter name="Alto" type="Real" array="False"/>
+            <parameter name="Ancho" type="Real" array="False"/>
+        </parameters>
+        <body>
+            <declare name="I" type="Integer" array="False" size=""/>
+            <for variable="I" start="1" end="2" direction="inc" step="1">
+                <forward expression="Alto" pen="down"/>
+                <turn expression="90" rotate="right"/>
+                <forward expression="Ancho" pen="down"/>
+                <turn expression="90" rotate="right"/>
+            </for>
+        </body>
+    </function>
+    <function name="HacerTriangulo" type="None" variable="">
+        <parameters>
+            <parameter name="Alto" type="Real" array="False"/>
+            <parameter name="Ancho" type="Real" array="False"/>
+        </parameters>
+        <body>
+            <turn expression="45" rotate="right"/>
+            <forward expression="sqrt(((Alto/2)*(Alto/2))+((Ancho/2)*(Ancho/2)))" pen="down"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="sqrt(((Alto/2)*(Alto/2))+((Ancho/2)*(Ancho/2)))" pen="down"/>
+        </body>
+    </function>
+</flowgorithm>

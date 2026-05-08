@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Escaleras"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-11-26 01:16:51 a.&#160;m."/>
+        <attribute name="created" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0yNjsxMjo0NDo1MCBhLsKgbS47MjUyMw=="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtQMzY7MjAyNS0xMS0yNjswMToxNjo1MSBhLsKgbS47MTsyNjI5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="I, Cantidad" type="Integer" array="False" size=""/>
+            <input variable="Cantidad"/>
+            <for variable="I" start="1" end="Cantidad" direction="inc" step="1">
+                <forward expression="100" pen="down"/>
+                <turn expression="90" rotate="right"/>
+                <forward expression="100" pen="down"/>
+                <turn expression="90" rotate="left"/>
+            </for>
+            <turn expression="180" rotate="right"/>
+            <forward expression="Cantidad*100" pen="down"/>
+            <turn expression="90" rotate="right"/>
+            <forward expression="Cantidad*100" pen="down"/>
+        </body>
+    </function>
+</flowgorithm>
