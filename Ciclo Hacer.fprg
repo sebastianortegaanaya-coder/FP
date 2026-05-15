@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Ciclo Hacer"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-05-14 07:48:55 pm"/>
+        <attribute name="created" value="RVNUVURJQU5URTtFUS0zNjsyMDI2LTA1LTE0OzA3OjQxOjA0IHBtOzI0MDI="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtFUS0zNjsyMDI2LTA1LTE0OzA3OjQ4OjU1IHBtOzE7MjUyMw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="I, CantidadE, Edad, Suma" type="Integer" array="False" size=""/>
+            <declare name="Promedio" type="Real" array="False" size=""/>
+            <assign variable="Suma" expression="0"/>
+            <assign variable="I" expression="0"/>
+            <input variable="CantidadE"/>
+            <do expression="I&lt;CantidadE">
+                <input variable="Edad"/>
+                <assign variable="Suma" expression="Suma+Edad"/>
+                <assign variable="I" expression="I+1"/>
+            </do>
+            <assign variable="Promedio" expression="Suma/CantidadE"/>
+            <output expression="Promedio" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
