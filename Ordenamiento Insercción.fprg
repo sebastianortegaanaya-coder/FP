@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Ordenamiento Insercci&#243;n"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-11-06 08:50:22 pm"/>
+        <attribute name="created" value="RVNUVURJQU5URTtFUS0zNjsyMDI1LTExLTA2OzA3OjMwOjUwIHBtOzIzOTg="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtFUS0zNjsyMDI1LTExLTA2OzA3OjQzOjA0IHBtOzE7RVNUVURJQU5URTtFUS0zNjsyMDI1LTExLTA2OzA2OjU3OjA0IHBtOzQ5NzM="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtFUS0zNjsyMDI1LTExLTA2OzA4OjUwOjIyIHBtOzE7MjUwOA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="V" type="Integer" array="True" size="7"/>
+            <declare name="P, J, Temp" type="Integer" array="False" size=""/>
+            <declare name="Bandera" type="Boolean" array="False" size=""/>
+            <assign variable="Bandera" expression="true"/>
+            <call expression="CrearVector(V)"/>
+            <for variable="P" start="1" end="6" direction="inc" step="1">
+                <assign variable="Temp" expression="V[P]"/>
+                <assign variable="J" expression="P"/>
+                <while expression="J&gt;0 and Temp&lt;V[J-1] and Bandera">
+                    <assign variable="V[J]" expression="V[J-1]"/>
+                    <assign variable="J" expression="J-1"/>
+                    <if expression="J=0">
+                        <then>
+                            <assign variable="Bandera" expression="false"/>
+                            <assign variable="J" expression="1"/>
+                        </then>
+                        <else/>
+                    </if>
+                    <assign variable="Bandera" expression="true"/>
+                </while>
+                <assign variable="V[J]" expression="Temp"/>
+            </for>
+        </body>
+    </function>
+    <function name="CrearVector" type="None" variable="">
+        <parameters>
+            <parameter name="V" type="Integer" array="True"/>
+        </parameters>
+        <body>
+            <declare name="I" type="Integer" array="False" size=""/>
+            <for variable="I" start="0" end="6" direction="inc" step="1">
+                <input variable="V[I]"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

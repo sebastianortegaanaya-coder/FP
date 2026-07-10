@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Contador de Palabras"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-02 10:07:08 pm"/>
+        <attribute name="created" value="RVNUVURJQU5URTtFUS0zNjsyMDI2LTA3LTAyOzA5OjA4OjI1IHBtOzI0MDk="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtFUS0zNjsyMDI2LTA3LTAyOzEwOjA3OjA4IHBtOzI7MjUxMA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="I, Tama&#241;o" type="Integer" array="False" size=""/>
+            <declare name="Palabra, Letra" type="String" array="False" size=""/>
+            <output expression="&quot;INTRODUZCA SU PALABRA&quot;" newline="True"/>
+            <input variable="Palabra"/>
+            <input variable="Letra"/>
+            <call expression="BuscarLetra(Palabra, Letra)"/>
+        </body>
+    </function>
+    <function name="BuscarLetra" type="Boolean" variable="Bandera">
+        <parameters>
+            <parameter name="Palabra" type="String" array="False"/>
+            <parameter name="Letra" type="String" array="False"/>
+        </parameters>
+        <body>
+            <declare name="Bandera" type="Boolean" array="False" size=""/>
+            <assign variable="Bandera" expression="False"/>
+            <declare name="J, Longitud" type="Integer" array="False" size=""/>
+            <assign variable="Longitud" expression="Len(Palabra)"/>
+            <assign variable="J" expression="0"/>
+            <while expression="J&lt; Longitud">
+                <if expression="Char(Palabra, J)==Letra">
+                    <then>
+                        <output expression="&quot;LA LETRA  &quot; &amp; Letra &amp; &quot; ESTA UBICADA EN LA POSICION &quot; &amp; J" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <assign variable="J" expression="J+1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Ciclo Para"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-05-21 09:41:01 pm"/>
+        <attribute name="created" value="RVNUVURJQU5URTtFUS0zNjsyMDI2LTA1LTE0OzA3OjA5OjU5IHBtOzI0MTY="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtFUS0zNjsyMDI2LTA1LTE0OzA3OjI5OjIzIHBtOzE7MjUxNw=="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtFUS0yMzsyMDI2LTA1LTIxOzA5OjQxOjAxIHBtOzE7MjUwMw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="I, Edad, CantidadE, Suma, J, CantidadSalones" type="Integer" array="False" size=""/>
+            <declare name="Promedio" type="Real" array="False" size=""/>
+            <input variable="CantidadSalones"/>
+            <assign variable="Suma" expression="0"/>
+            <for variable="J" start="1" end="CantidadSalones" direction="inc" step="1">
+                <input variable="CantidadE"/>
+                <for variable="I" start="1" end="CantidadE" direction="inc" step="1">
+                    <comment text="Pido Edad"/>
+                    <input variable="Edad"/>
+                    <assign variable="Suma" expression="Suma+Edad"/>
+                </for>
+            </for>
+            <assign variable="Promedio" expression="Suma/CantidadE"/>
+            <output expression="Promedio" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

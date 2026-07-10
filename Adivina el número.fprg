@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Adivina el n&#250;mero"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-06-18 07:55:00 pm"/>
+        <attribute name="created" value="RVNUVURJQU5URTtFUS0zNjsyMDI2LTA2LTE4OzA3OjM1OjI3IHBtOzI0MTU="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtFUS0zNjsyMDI2LTA2LTE4OzA3OjU1OjAwIHBtOzE7MjUxNg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="NumeroSecreto, NumeroUsuario, Intentos" type="Integer" array="False" size=""/>
+            <declare name="Adivino" type="Boolean" array="False" size=""/>
+            <assign variable="NumeroSecreto" expression="random(100)+1"/>
+            <assign variable="Intentos" expression="0"/>
+            <assign variable="Adivino" expression="False"/>
+            <while expression="Intentos&lt;6 &amp;&amp; Adivino=False">
+                <output expression="&quot;Escribe un n&#250;mero del 1 al 100&quot;" newline="True"/>
+                <input variable="NumeroUsuario"/>
+                <assign variable="Intentos" expression="Intentos+1"/>
+                <if expression="NumeroUsuario=NumeroSecreto">
+                    <then>
+                        <output expression="&quot;&#161;Correcto!&quot;" newline="True"/>
+                        <assign variable="Adivino" expression="True"/>
+                    </then>
+                    <else>
+                        <if expression="NumeroUsuario&gt;NumeroSecreto">
+                            <then>
+                                <output expression="&quot;El n&#250;mero es menor&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;El n&#250;mero es mayor&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </while>
+            <if expression="Adivino=False">
+                <then>
+                    <output expression="&quot;Perdiste, el n&#250;mero secreto era...&quot;" newline="True"/>
+                    <output expression="NumeroSecreto" newline="True"/>
+                </then>
+                <else/>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

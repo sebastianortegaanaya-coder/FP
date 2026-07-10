@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Figura A"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-16 11:36:26 a.&#160;m."/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLVRIM0QySDc7MjAyNi0wNC0xNjswOToxMTozMiBhLsKgbS47MzAzMg=="/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVRIM0QySDc7MjAyNi0wNC0xNjsxMTozNjoyNiBhLsKgbS47MTszMTQz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="AreaT" type="Integer" array="False" size=""/>
+            <declare name="LadoA, LadoB, LadoC" type="Integer" array="False" size=""/>
+            <input variable="LadoA"/>
+            <input variable="LadoB"/>
+            <input variable="LadoC"/>
+            <assign variable="AreaT" expression="(LadoC*LadoB)+(((LadoA-LadoC)*LadoB)/2)"/>
+            <output expression="AreaT" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

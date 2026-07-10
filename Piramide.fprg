@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Piramide"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-06-18 12:56:36 p.&#160;m."/>
+        <attribute name="created" value="RVNUVURJQU5URTtFUS0zNjsyMDI1LTExLTIwOzA3OjI1OjI5IHBtOzI0MDQ="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtFUS0zNjsyMDI1LTExLTIwOzA5OjUxOjAwIHBtOzE7MjUwMg=="/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVRIM0QySDc7MjAyNi0wNi0xODsxMjo1NjozNiBwLsKgbS47MTszMTY2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Altura, Ancho, Largo" type="Real" array="False" size=""/>
+            <input variable="Altura"/>
+            <input variable="Ancho"/>
+            <input variable="Largo"/>
+            <output expression="VolumenPiramide(Altura,Ancho,Largo)" newline="True"/>
+            <output expression="AreaPiramide(Altura,Ancho,Largo)" newline="True"/>
+            <output expression="AreaPiramide2 (Altura, Ancho, Largo)" newline="True"/>
+        </body>
+    </function>
+    <function name="AreaPiramide" type="Real" variable="AreaTotal">
+        <parameters>
+            <parameter name="Altura" type="Real" array="False"/>
+            <parameter name="Ancho" type="Real" array="False"/>
+            <parameter name="Largo" type="Real" array="False"/>
+        </parameters>
+        <body>
+            <declare name="PiramideApotea, AreaTriangulo, BaseApotea, AreaTrianguloTotal, AreaTotal, AreaCuadrado" type="Real" array="False" size=""/>
+            <assign variable="BaseApotea" expression="Ancho/2"/>
+            <assign variable="AreaCuadrado" expression="Ancho*Largo"/>
+            <assign variable="PiramideApotea" expression="sqrt((Altura^2)+(BaseApotea^2))"/>
+            <assign variable="AreaTriangulo" expression="((PiramideApotea*(Ancho/2))/2)*2"/>
+            <assign variable="AreaTrianguloTotal" expression="AreaTriangulo*4"/>
+            <assign variable="AreaTotal" expression="AreaCuadrado+AreaTrianguloTotal"/>
+        </body>
+    </function>
+    <function name="AreaPiramide2" type="Real" variable="AreaTotal2">
+        <parameters>
+            <parameter name="Altura" type="Real" array="False"/>
+            <parameter name="Ancho" type="Real" array="False"/>
+            <parameter name="Largo" type="Real" array="False"/>
+        </parameters>
+        <body>
+            <declare name="PiramideApotea, BaseApotea, BaseArea, AreaTotal2, PerimetroCuadrado, AreaLateral" type="Real" array="False" size=""/>
+            <assign variable="BaseApotea" expression="Ancho/2"/>
+            <assign variable="BaseArea" expression="Ancho*Largo"/>
+            <assign variable="PerimetroCuadrado" expression="(2*Ancho)+(2*Largo)"/>
+            <assign variable="PiramideApotea" expression="sqrt((Altura^2)+(BaseApotea^2))"/>
+            <assign variable="AreaLateral" expression="(PerimetroCuadrado*PiramideApotea)/2"/>
+            <assign variable="AreaTotal2" expression="BaseArea+AreaLateral"/>
+        </body>
+    </function>
+    <function name="VolumenPiramide" type="Real" variable="Volumen">
+        <parameters>
+            <parameter name="Altura" type="Real" array="False"/>
+            <parameter name="Ancho" type="Real" array="False"/>
+            <parameter name="Largo" type="Real" array="False"/>
+        </parameters>
+        <body>
+            <declare name="Volumen" type="Real" array="False" size=""/>
+            <assign variable="Volumen" expression="(Altura*Ancho*Largo)/3"/>
+        </body>
+    </function>
+</flowgorithm>

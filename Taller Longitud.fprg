@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Taller Longitud"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-06-18 07:11:26 pm"/>
+        <attribute name="created" value="RVNUVURJQU5URTtFUS0zNjsyMDI2LTA2LTE4OzA3OjAzOjA3IHBtOzI0MDg="/>
+        <attribute name="edited" value="RVNUVURJQU5URTtFUS0zNjsyMDI2LTA2LTE4OzA3OjExOjI2IHBtOzE7MjUxNg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="X1, X2, Y1, Y2, Long" type="Real" array="False" size=""/>
+            <input variable="X1"/>
+            <input variable="Y1"/>
+            <input variable="X2"/>
+            <input variable="Y2"/>
+            <assign variable="Long" expression="sqrt(((X2-X1)^2)+((Y2-Y1)^2))"/>
+            <output expression="Long" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

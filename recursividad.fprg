@@ -1,0 +1,223 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="recursividad"/>
+        <attribute name="authors" value="ESTUDIANTE"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-02 09:08:05 pm"/>
+        <attribute name="created" value="RVNUVURJQU5URTtFUS0zNjsyMDI2LTA2LTI1OzA2OjUxOjA1IHBtOzI0MDY="/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVRIM0QySDc7MjAyNi0wNy0wMjswNTo0ODo0MSBwLsKgbS47MTszMTU5"/>
+        <attribute name="edited" value="RVNUVURJQU5URTtFUS0zNjsyMDI2LTA3LTAyOzA5OjA4OjA1IHBtOzg7MjUyMg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <call expression="Menu()"/>
+        </body>
+    </function>
+    <function name="FactorN" type="Integer" variable="Facto">
+        <parameters>
+            <parameter name="Numero" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="Facto" type="Integer" array="False" size=""/>
+            <if expression="Numero == 1">
+                <then>
+                    <assign variable="Facto" expression="1"/>
+                </then>
+                <else>
+                    <assign variable="Facto" expression="Numero*FactorN(Numero-1)"/>
+                </else>
+            </if>
+        </body>
+    </function>
+    <function name="Fibonacci" type="Integer" variable="Suma2">
+        <parameters>
+            <parameter name="Numero" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="Suma2" type="Integer" array="False" size=""/>
+            <if expression="Numero == 0">
+                <then>
+                    <assign variable="Suma2" expression="0"/>
+                </then>
+                <else>
+                    <if expression="Numero == 1">
+                        <then>
+                            <assign variable="Suma2" expression="1"/>
+                        </then>
+                        <else>
+                            <assign variable="Suma2" expression="Fibonacci(Numero-1)+Fibonacci(Numero-2)"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+    <function name="HacerArbol" type="None" variable="">
+        <parameters>
+            <parameter name="Nivel" type="Integer" array="False"/>
+            <parameter name="Longitud" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <if expression="Nivel &gt; 0">
+                <then>
+                    <forward expression="Longitud" pen="down"/>
+                    <turn expression="45" rotate="left"/>
+                    <call expression="HacerArbol(Nivel-1, Longitud*0.75)"/>
+                    <turn expression="45" rotate="right"/>
+                    <call expression="HacerArbol(Nivel-1, Longitud*0.75)"/>
+                    <turn expression="45" rotate="right"/>
+                    <call expression="HacerArbol(Nivel-1, Longitud*0.75)"/>
+                    <turn expression="45" rotate="left"/>
+                    <forward expression="-Longitud" pen="down"/>
+                </then>
+                <else/>
+            </if>
+        </body>
+    </function>
+    <function name="HacerCuadrado" type="None" variable="">
+        <parameters>
+            <parameter name="Longitud" type="Integer" array="False"/>
+            <parameter name="Nivel" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="U" type="Integer" array="False" size=""/>
+            <if expression="Nivel == 0">
+                <then/>
+                <else>
+                    <for variable="U" start="1" end="4" direction="inc" step="1">
+                        <forward expression="Longitud" pen="down"/>
+                        <turn expression="90" rotate="right"/>
+                        <call expression="HacerCuadrado(Longitud/3, Nivel-1)"/>
+                    </for>
+                </else>
+            </if>
+        </body>
+    </function>
+    <function name="HacerTriangulo" type="None" variable="">
+        <parameters>
+            <parameter name="Longitud" type="Integer" array="False"/>
+            <parameter name="Nivel" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="H" type="Integer" array="False" size=""/>
+            <if expression="Nivel == 0">
+                <then/>
+                <else>
+                    <for variable="H" start="1" end="3" direction="inc" step="1">
+                        <forward expression="Longitud" pen="down"/>
+                        <turn expression="120" rotate="right"/>
+                        <call expression="HacerTriangulo(Longitud/2, Nivel-1)"/>
+                    </for>
+                </else>
+            </if>
+        </body>
+    </function>
+    <function name="Menu" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Opcion, Numero, I, Longitud, Nivel" type="Integer" array="False" size=""/>
+            <declare name="Continuar" type="Boolean" array="False" size=""/>
+            <assign variable="Continuar" expression="true"/>
+            <while expression="Continuar">
+                <output expression="&quot;====MENU RECURSIVIDAD====&quot;" newline="True"/>
+                <output expression="&quot;1. SUMAR HASTA N N&#218;MEROS&quot;" newline="True"/>
+                <output expression="&quot;2. FACTORIAL&quot;" newline="True"/>
+                <output expression="&quot;3. FIBONACCI&quot;" newline="True"/>
+                <output expression="&quot;4. ARBOL&quot;" newline="True"/>
+                <output expression="&quot;5. TRIANGULO DE SIERPINSKI&quot;" newline="True"/>
+                <output expression="&quot;6. ALFOMBRA DE SIERPINSKI&quot;" newline="True"/>
+                <output expression="&quot;9. SALIR&quot;" newline="True"/>
+                <input variable="Opcion"/>
+                <clear/>
+                <if expression="Opcion = 9">
+                    <then>
+                        <assign variable="Continuar" expression="false"/>
+                    </then>
+                    <else>
+                        <if expression="Opcion = 1">
+                            <then>
+                                <output expression="&quot;DIGITE EL VALOR DEL N&#218;MERO: &quot;" newline="False"/>
+                                <input variable="Numero"/>
+                                <output expression="&quot;LA SUMA DE 1 HASTA &quot; &amp; Numero &amp; &quot; ES: &quot; &amp; SumaN(Numero)" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="Opcion = 2">
+                                    <then>
+                                        <output expression="&quot;DIGITE EL VALOR DEL N&#218;MERO:&quot;" newline="False"/>
+                                        <input variable="Numero"/>
+                                        <output expression="&quot;EL FACTORIAL DE 1 HASTA &quot; &amp; Numero &amp; &quot; ES: &quot; &amp; FactorN(Numero)" newline="True"/>
+                                    </then>
+                                    <else>
+                                        <if expression="Opcion = 3">
+                                            <then>
+                                                <output expression="&quot;DIGITE EL VALOR DEL N&#218;MERO:&quot;" newline="False"/>
+                                                <input variable="Numero"/>
+                                                <for variable="I" start="1" end="Numero" direction="inc" step="1">
+                                                    <output expression="Fibonacci(I) &amp; &quot; - &quot;" newline="False"/>
+                                                </for>
+                                                <output expression="&quot;&quot;" newline="True"/>
+                                            </then>
+                                            <else>
+                                                <if expression="Opcion = 4">
+                                                    <then>
+                                                        <output expression="&quot;DIGITE LA CANTIDAD DE NIVELES:&quot;" newline="False"/>
+                                                        <input variable="Nivel"/>
+                                                        <output expression="&quot;DIGITE LA LONGITUD:&quot;" newline="False"/>
+                                                        <input variable="Longitud"/>
+                                                        <call expression="HacerArbol(Nivel, Longitud)"/>
+                                                    </then>
+                                                    <else>
+                                                        <if expression="Opcion = 5">
+                                                            <then>
+                                                                <output expression="&quot;DIGITE LA LONGITUD DEL TRIANGULO:&quot;" newline="False"/>
+                                                                <input variable="Longitud"/>
+                                                                <output expression="&quot;DIGITE LA CANTIDAD DE NIVELES:&quot;" newline="False"/>
+                                                                <input variable="Nivel"/>
+                                                                <turn expression="30" rotate="right"/>
+                                                                <call expression="HacerTriangulo(Longitud, Nivel)"/>
+                                                            </then>
+                                                            <else>
+                                                                <if expression="Opcion = 6">
+                                                                    <then>
+                                                                        <output expression="&quot;DIGITE LA LONGITUD DEL CUADRADO:&quot;" newline="False"/>
+                                                                        <input variable="Longitud"/>
+                                                                        <output expression="&quot;DIGITE LA CANTIDAD DE NIVELES:&quot;" newline="False"/>
+                                                                        <input variable="Nivel"/>
+                                                                        <call expression="HacerCuadrado(Longitud, Nivel)"/>
+                                                                    </then>
+                                                                    <else/>
+                                                                </if>
+                                                            </else>
+                                                        </if>
+                                                    </else>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </while>
+        </body>
+    </function>
+    <function name="SumaN" type="Integer" variable="Suma">
+        <parameters>
+            <parameter name="Numero" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="Suma" type="Integer" array="False" size=""/>
+            <if expression="Numero == 1">
+                <then>
+                    <assign variable="Suma" expression="1"/>
+                </then>
+                <else>
+                    <assign variable="Suma" expression="Numero+SumaN(Numero-1)"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
